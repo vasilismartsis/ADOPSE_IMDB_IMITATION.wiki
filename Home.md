@@ -3,7 +3,7 @@
 
 * Meetings: (Κάθε Σάββατο και Κυριακή).
 
-Roles:
+* Roles:
 * Project manager (coordination) : Μάρτσης Βασίλειος
 * Software development - front end :
 * Software development - back end :
