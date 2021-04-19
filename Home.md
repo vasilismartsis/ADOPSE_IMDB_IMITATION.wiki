@@ -7,8 +7,8 @@
 
 Project manager (coordination) : Μάρτσης Βασίλειος
 
-Software development - front end :
+Software development - front end : Μάρτσης Βασίλειος, Τσουρελάς Μάριος, Μιχαηλίδου Παρθένα
 
-Software development - back end :
+Software development - back end : Μάρτσης Βασίλειος, Πετριανός Αθανάσιος, Μιχαηλίδου Παρθένα
 
-User experience (desighn, testing) :
+User experience (desighn, testing) :  Μιχαηλίδου Παρθένα, Πετριανός Αθανάσιος
