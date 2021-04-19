@@ -5,10 +5,10 @@
 
 * Roles:
 
-Project manager (coordination) : Μάρτσης Βασίλειος
+(Project manager (coordination) : Μάρτσης Βασίλειος,
 
-Software development - front end : Μάρτσης Βασίλειος, Τσουρελάς Μάριος, Μιχαηλίδου Παρθένα
+Software development - front end : Μάρτσης Βασίλειος, Τσουρελάς Μάριος, Μιχαηλίδου Παρθένα,
 
-Software development - back end : Μάρτσης Βασίλειος, Πετριανός Αθανάσιος, Μιχαηλίδου Παρθένα
+Software development - back end : Μάρτσης Βασίλειος, Πετριανός Αθανάσιος, Μιχαηλίδου Παρθένα,
 
-User experience (desighn, testing) :  Μιχαηλίδου Παρθένα, Πετριανός Αθανάσιος
+User experience (desighn, testing) :  Μιχαηλίδου Παρθένα, Πετριανός Αθανάσιος)
