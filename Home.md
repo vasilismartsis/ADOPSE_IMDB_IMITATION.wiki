@@ -10,4 +10,4 @@
 * **User experience (design, testing) :**	Μιχαηλίδου Παρθένα, Πετριανός Αθανάσιος
 
 # Meetings: 
-* Κάθε Σάββατο και Κυριακή
+* Every Saturday and Sunday
