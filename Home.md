@@ -6,6 +6,9 @@
 * Roles:
 
 Project manager (coordination) : Μάρτσης Βασίλειος
+
 Software development - front end :
+
 Software development - back end :
+
 User experience (desighn, testing) :
