@@ -2,4 +2,7 @@
 * [DB Diagram](https://drive.google.com/file/d/1fX-yZIAyJbSrHathdejhRSG6QXaMuJ7M/view?usp=sharing)
 * [ER Diagram]()
 
+# Roles
+> haha
+
 * Meetings: (Κάθε Σάββατο και Κυριακή).
