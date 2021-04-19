@@ -6,10 +6,10 @@
 * [ER Diagram]()
 
 # Roles
-* Project manager (coordination) :	Μάρτσης Βασίλειος
-* Software development - Front end :	Μάρτσης Βασίλειος, Τσουρελάς Μάριος, Μιχαηλίδου Παρθένα
-* Software development - Back end :	Μάρτσης Βασίλειος, Πετριανός Αθανάσιος, Μιχαηλίδου Παρθένα
-* User experience (design, testing) :	Μιχαηλίδου Παρθένα, Πετριανός Αθανάσιος
+* **Project manager (coordination) :**	Μάρτσης Βασίλειος
+* **Software development - Front end :**	Μάρτσης Βασίλειος, Τσουρελάς Μάριος, Μιχαηλίδου Παρθένα
+* **Software development - Back end :**	Μάρτσης Βασίλειος, Πετριανός Αθανάσιος, Μιχαηλίδου Παρθένα
+* **User experience (design, testing) :**	Μιχαηλίδου Παρθένα, Πετριανός Αθανάσιος
 
 # Meetings: 
 * Κάθε Σάββατο και Κυριακή)
