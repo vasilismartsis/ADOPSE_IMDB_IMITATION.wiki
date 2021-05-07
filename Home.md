@@ -1,7 +1,7 @@
 # Functional Requirements
-* [Funtional Requirements](https://docs.google.com/spreadsheets/d/10Q4j_8At0HB6J-s6rQGjBDTtx2afBiF7b6xnZ1klz6s/edit#gid=0)
+* [Funtional Requirements](https://docs.google.com/spreadsheets/d/10Q4j_8At0HB6J-s6rQGjBDTtx2afBiF7b6xnZ1klz6s/edit?usp=sharing)
 # DB/ER Diagram
-* [DB/ER Diagram](https://drive.google.com/file/d/1X0dXL_hV8yB_4MikgjGlqTGzyA4PnReZ/view?usp=sharing)
+* [DB/ER Diagram](https://drive.google.com/file/d/1ZcXQr7mLlY-xlCk2nDWO1CFq9kvJfXkB/view?usp=sharing)
 
 # Roles
 * **Project manager (coordination) :**	Μάρτσης Βασίλειος
